@@ -1,0 +1,8 @@
+{
+  "scope": "local-lab",
+  "services": [
+    {"address": "127.0.0.1", "transport": "tcp", "port": 8080, "name": "lab-web"},
+    {"address": "127.0.0.1", "transport": "tcp", "port": 9000, "name": "admin-demo"},
+    {"address": "0:0:0:0:0:0:0:1", "transport": "udp", "port": 5300, "name": "lab-dns-debug"}
+  ]
+}
