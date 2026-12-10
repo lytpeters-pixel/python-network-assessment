@@ -1,0 +1,41 @@
+{
+  "scope": "local-lab",
+  "services": [
+    {
+      "address": "127.0.0.1",
+      "transport": "tcp",
+      "port": 8080,
+      "expected": "lab-web",
+      "observed": "lab-web",
+      "status": "matched",
+      "recommendation": ""
+    },
+    {
+      "address": "127.0.0.1",
+      "transport": "tcp",
+      "port": 8443,
+      "expected": "lab-tls",
+      "observed": null,
+      "status": "missing",
+      "recommendation": "Check snapshot completeness and verify whether the approved service should be present."
+    },
+    {
+      "address": "127.0.0.1",
+      "transport": "tcp",
+      "port": 9000,
+      "expected": null,
+      "observed": "admin-demo",
+      "status": "unexpected",
+      "recommendation": "Confirm ownership and remove or restrict an unapproved listener."
+    },
+    {
+      "address": "::1",
+      "transport": "udp",
+      "port": 5300,
+      "expected": "lab-dns",
+      "observed": "lab-dns-debug",
+      "status": "label_changed",
+      "recommendation": "Confirm listener identity with the owner and reconcile the inventory."
+    }
+  ]
+}
