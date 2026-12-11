@@ -8,6 +8,9 @@
       "expected": "lab-web",
       "observed": "lab-web",
       "status": "matched",
+      "priority": "none",
+      "configuration_drift": [],
+      "declared_exposure": "unknown",
       "recommendation": ""
     },
     {
@@ -17,6 +20,9 @@
       "expected": "lab-tls",
       "observed": null,
       "status": "missing",
+      "priority": "low",
+      "configuration_drift": [],
+      "declared_exposure": null,
       "recommendation": "Check snapshot completeness and verify whether the approved service should be present."
     },
     {
@@ -26,6 +32,9 @@
       "expected": null,
       "observed": "admin-demo",
       "status": "unexpected",
+      "priority": "medium",
+      "configuration_drift": [],
+      "declared_exposure": "unknown",
       "recommendation": "Confirm ownership and remove or restrict an unapproved listener."
     },
     {
@@ -35,7 +44,10 @@
       "expected": "lab-dns",
       "observed": "lab-dns-debug",
       "status": "label_changed",
-      "recommendation": "Confirm listener identity with the owner and reconcile the inventory."
+      "priority": "low",
+      "configuration_drift": [],
+      "declared_exposure": "unknown",
+      "recommendation": "Confirm listener identity and declared settings with the owner."
     }
   ]
 }

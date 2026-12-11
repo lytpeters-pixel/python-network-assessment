@@ -1,0 +1,27 @@
+Python 3.9.6
+test_cli_distinguishes_drift_from_error (test_inventory.InventoryTests) ... ok
+test_comparison_and_empty_inventory (test_inventory.InventoryTests) ... ok
+test_duplicate_endpoint_aliases (test_inventory.InventoryTests) ... ok
+test_duplicate_json_field (test_inventory.InventoryTests) ... ok
+test_invalid_fields (test_inventory.InventoryTests) ... ok
+test_declared_loopback_must_match_bind_address (test_priority.InventoryPriorityTests) ... ok
+test_priority_distinguishes_declared_drift_from_network_observation (test_priority.InventoryPriorityTests) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.007s
+
+OK
+
+Python 3.12.16
+test_cli_distinguishes_drift_from_error (test_inventory.InventoryTests.test_cli_distinguishes_drift_from_error) ... ok
+test_comparison_and_empty_inventory (test_inventory.InventoryTests.test_comparison_and_empty_inventory) ... ok
+test_duplicate_endpoint_aliases (test_inventory.InventoryTests.test_duplicate_endpoint_aliases) ... ok
+test_duplicate_json_field (test_inventory.InventoryTests.test_duplicate_json_field) ... ok
+test_invalid_fields (test_inventory.InventoryTests.test_invalid_fields) ... ok
+test_declared_loopback_must_match_bind_address (test_priority.InventoryPriorityTests.test_declared_loopback_must_match_bind_address) ... ok
+test_priority_distinguishes_declared_drift_from_network_observation (test_priority.InventoryPriorityTests.test_priority_distinguishes_declared_drift_from_network_observation) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.005s
+
+OK
