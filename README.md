@@ -39,3 +39,18 @@ Explain why TCP and UDP on the same port are distinct keys. Describe how IPv6 no
 ## Provenance
 
 AI-assisted implementation, documentation and test execution for Peter Olaitan's portfolio. Peter's independent reproduction and review are pending.
+
+## Upgrade verification
+
+Optional exposure and criticality fields add configuration drift and a deterministic triage queue. Unexpected listeners declared on a shared lab segment and missing critical services receive high priority. A higher priority is a review order conditioned on the declarations. It does not verify actual reachability. The [triage fixture output](evidence/triage.md) shows the rule decisions.
+
+```sh
+python3 -m network_assessment --approved lab/policy-approved.json --observed lab/policy-observed.json --format markdown
+```
+
+```mermaid
+flowchart LR
+    A[Approved and observed snapshots] --> B[Validate and normalize endpoints] --> C[Compare service and configuration metadata] --> D[JSON or Markdown triage]
+```
+
+[Current test transcript](evidence/test-run.txt)
