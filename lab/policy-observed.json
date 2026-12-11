@@ -1,0 +1,4 @@
+{"scope":"local-lab","services":[
+  {"address":"10.10.5.2","transport":"tcp","port":8443,"name":"review-ui","exposure":"shared-lab","criticality":"critical"},
+  {"address":"10.10.5.3","transport":"tcp","port":8000,"name":"demo","exposure":"shared-lab"}
+]}
